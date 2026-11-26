@@ -19,6 +19,7 @@ require (
 	github.com/invopop/gobl.es.verifactu v0.41.0
 	github.com/invopop/gobl.fi.finvoice v0.0.6
 	github.com/invopop/gobl.fr.ctc v0.0.19
+	github.com/invopop/gobl.hr.fiskal v0.0.3
 	github.com/invopop/gobl.it.sdi v0.90.0
 	github.com/invopop/gobl.mx.cfdi v0.70.0
 	github.com/invopop/gobl.peppol v0.0.5

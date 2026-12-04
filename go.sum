@@ -47,8 +47,8 @@ github.com/invopop/gobl.cii v0.85.0 h1:EbVISpzaBdOlnGxh/M0JMNUMMl0xbSRmi/DTez5YH
 github.com/invopop/gobl.cii v0.85.0/go.mod h1:YQZ5XlHyEFPerP9TgCXAr1Bb7YIlkjssQIKY0P/2R50=
 github.com/invopop/gobl.co.dian v0.0.5 h1:qI2npuTv9twBPTKyp0d/4xTiw4a3vZGOyOBucK/Oz1M=
 github.com/invopop/gobl.co.dian v0.0.5/go.mod h1:i/bdrT1SnB7KPpJmPLUL0kqcn7OOZibEHIG1uNPXndc=
-github.com/invopop/gobl.cz.eet v0.0.1 h1:H13nufNkGb+s6MXLfKx4055ZkTcZFGmucAeKOo2XUNw=
-github.com/invopop/gobl.cz.eet v0.0.1/go.mod h1:B7EACRgZ3q0XXRB+/g8w6ZBtL+RE21/Mi0As12GPFUU=
+github.com/invopop/gobl.cz.eet v0.0.2 h1:1M/NY+jAz73Ub68S0rPowgcBa1oWfFpcZLpd9/IDSIA=
+github.com/invopop/gobl.cz.eet v0.0.2/go.mod h1:fTc91mQ2qd/oyJ1kH+ktoQrV4lRdqPm7KkubRRqG/Lc=
 github.com/invopop/gobl.de.xinvoice v0.0.10 h1:9eudq5FNe85ggZMGyQUPJ088hZEjyW7y+Cdn+fxef8Q=
 github.com/invopop/gobl.de.xinvoice v0.0.10/go.mod h1:THGf6CW2ST/H09jwI4fxn1S9EVEucdmgYMvx2A3qft0=
 github.com/invopop/gobl.dk.oioubl v0.0.9 h1:Bi3KXZah0Q9SqZWS57VWulGsHif4itCqtBgzj1LgOZ8=

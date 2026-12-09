@@ -10,7 +10,7 @@ require (
 	github.com/invopop/gobl.ar.arca v0.0.3
 	github.com/invopop/gobl.br.nfe v0.0.4
 	github.com/invopop/gobl.br.nfse v0.0.4
-	github.com/invopop/gobl.cii v0.85.0
+	github.com/invopop/gobl.cii v0.86.0
 	github.com/invopop/gobl.co.dian v0.0.5
 	github.com/invopop/gobl.cz.eet v0.0.2
 	github.com/invopop/gobl.de.xinvoice v0.0.10
@@ -26,7 +26,7 @@ require (
 	github.com/invopop/gobl.pt.saft v0.0.13
 	github.com/invopop/gobl.ro.anaf v0.7.0
 	github.com/invopop/gobl.sa.zatca v0.0.7
-	github.com/invopop/gobl.ubl v0.103.0
+	github.com/invopop/gobl.ubl v0.105.0
 	github.com/invopop/icons v0.14.0
 	github.com/invopop/popui.go v0.30.0
 	github.com/invopop/yaml v0.3.1

@@ -20,7 +20,7 @@ require (
 	github.com/invopop/gobl.fi.finvoice v0.0.6
 	github.com/invopop/gobl.fr.ctc v0.0.19
 	github.com/invopop/gobl.it.sdi v0.90.0
-	github.com/invopop/gobl.mx.cfdi v0.68.0
+	github.com/invopop/gobl.mx.cfdi v0.70.0
 	github.com/invopop/gobl.peppol v0.0.5
 	github.com/invopop/gobl.pl.ksef v0.49.0
 	github.com/invopop/gobl.pt.saft v0.0.13
@@ -61,6 +61,7 @@ require (
 	github.com/labstack/gommon v0.5.0 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.22 // indirect
+	github.com/nbio/xml v0.0.0-20260120185757-5486e0eaec83 // indirect
 	github.com/pb33f/ordered-map/v2 v2.3.1 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect

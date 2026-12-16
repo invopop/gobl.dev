@@ -18,15 +18,15 @@ require (
 	github.com/invopop/gobl.es.facturae v0.30.0
 	github.com/invopop/gobl.es.verifactu v0.41.0
 	github.com/invopop/gobl.fi.finvoice v0.0.6
-	github.com/invopop/gobl.fr.ctc v0.0.19
+	github.com/invopop/gobl.fr.ctc v0.0.20
 	github.com/invopop/gobl.it.sdi v0.90.0
 	github.com/invopop/gobl.mx.cfdi v0.70.0
-	github.com/invopop/gobl.peppol v0.0.5
+	github.com/invopop/gobl.peppol v0.0.6
 	github.com/invopop/gobl.pl.ksef v0.49.0
 	github.com/invopop/gobl.pt.saft v0.0.13
 	github.com/invopop/gobl.ro.anaf v0.7.0
 	github.com/invopop/gobl.sa.zatca v0.0.7
-	github.com/invopop/gobl.ubl v0.103.0
+	github.com/invopop/gobl.ubl v0.106.0
 	github.com/invopop/icons v0.14.0
 	github.com/invopop/popui.go v0.30.0
 	github.com/invopop/yaml v0.3.1

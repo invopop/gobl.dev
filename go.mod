@@ -10,7 +10,7 @@ require (
 	github.com/invopop/gobl.ar.arca v0.0.3
 	github.com/invopop/gobl.br.nfe v0.0.5
 	github.com/invopop/gobl.br.nfse v0.0.4
-	github.com/invopop/gobl.cii v0.85.0
+	github.com/invopop/gobl.cii v0.87.0
 	github.com/invopop/gobl.co.dian v0.0.5
 	github.com/invopop/gobl.cz.eet v0.0.2
 	github.com/invopop/gobl.de.xinvoice v0.0.10

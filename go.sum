@@ -51,8 +51,8 @@ github.com/invopop/gobl.co.dian v0.0.5 h1:qI2npuTv9twBPTKyp0d/4xTiw4a3vZGOyOBucK
 github.com/invopop/gobl.co.dian v0.0.5/go.mod h1:i/bdrT1SnB7KPpJmPLUL0kqcn7OOZibEHIG1uNPXndc=
 github.com/invopop/gobl.cz.eet v0.0.2 h1:1M/NY+jAz73Ub68S0rPowgcBa1oWfFpcZLpd9/IDSIA=
 github.com/invopop/gobl.cz.eet v0.0.2/go.mod h1:fTc91mQ2qd/oyJ1kH+ktoQrV4lRdqPm7KkubRRqG/Lc=
-github.com/invopop/gobl.de.xinvoice v0.0.10 h1:9eudq5FNe85ggZMGyQUPJ088hZEjyW7y+Cdn+fxef8Q=
-github.com/invopop/gobl.de.xinvoice v0.0.10/go.mod h1:THGf6CW2ST/H09jwI4fxn1S9EVEucdmgYMvx2A3qft0=
+github.com/invopop/gobl.de.xinvoice v0.0.12 h1:V2rLdGcViueao/v/K/GjqHNQVQLCLbIfLOhvZ2VHjlU=
+github.com/invopop/gobl.de.xinvoice v0.0.12/go.mod h1:Lx0PJy2+Xnur+4DPGouew2XArUm7naWTRYeQl4Rio7c=
 github.com/invopop/gobl.dk.oioubl v0.0.9 h1:Bi3KXZah0Q9SqZWS57VWulGsHif4itCqtBgzj1LgOZ8=
 github.com/invopop/gobl.dk.oioubl v0.0.9/go.mod h1:+5kt1RYq0I6g3R8MEFo9qrXJORBy1uVDpNl4CJyQY6E=
 github.com/invopop/gobl.es.facturae v0.30.0 h1:++keLzbiTv0PVsIyBA5tisKt0Xx0ob6jRDRqa9/OBkk=

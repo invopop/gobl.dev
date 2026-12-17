@@ -13,7 +13,7 @@ require (
 	github.com/invopop/gobl.cii v0.87.0
 	github.com/invopop/gobl.co.dian v0.0.5
 	github.com/invopop/gobl.cz.eet v0.0.2
-	github.com/invopop/gobl.de.xinvoice v0.0.12
+	github.com/invopop/gobl.de.xinvoice v0.0.13
 	github.com/invopop/gobl.dk.oioubl v0.0.9
 	github.com/invopop/gobl.es.facturae v0.30.0
 	github.com/invopop/gobl.es.verifactu v0.41.0

@@ -6,7 +6,7 @@ require (
 	github.com/a-h/templ v0.3.1001
 	github.com/google/go-cmp v0.7.0
 	github.com/imdario/mergo v0.3.16
-	github.com/invopop/gobl v0.513.0
+	github.com/invopop/gobl v0.513.1-0.20261222104656-46e7a3ac88c5
 	github.com/invopop/gobl.ar.arca v0.0.3
 	github.com/invopop/gobl.br.nfe v0.0.6
 	github.com/invopop/gobl.br.nfse v0.0.4
@@ -19,6 +19,7 @@ require (
 	github.com/invopop/gobl.es.verifactu v0.41.0
 	github.com/invopop/gobl.fi.finvoice v0.0.6
 	github.com/invopop/gobl.fr.ctc v0.0.20
+	github.com/invopop/gobl.hr.eracun v0.0.0-20261216201713-a52b4a7a61e4
 	github.com/invopop/gobl.it.sdi v0.90.0
 	github.com/invopop/gobl.mx.cfdi v0.70.0
 	github.com/invopop/gobl.peppol v0.0.6
@@ -26,7 +27,7 @@ require (
 	github.com/invopop/gobl.pt.saft v0.0.15
 	github.com/invopop/gobl.ro.anaf v0.7.0
 	github.com/invopop/gobl.sa.zatca v0.0.7
-	github.com/invopop/gobl.ubl v0.106.0
+	github.com/invopop/gobl.ubl v0.107.0
 	github.com/invopop/icons v0.14.0
 	github.com/invopop/popui.go v0.30.0
 	github.com/invopop/yaml v0.3.1
@@ -54,7 +55,7 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/invopop/jsonschema v0.14.0 // indirect
 	github.com/invopop/validation v0.8.0 // indirect
-	github.com/invopop/xmlctx v0.14.0 // indirect
+	github.com/invopop/xmlctx v0.15.0 // indirect
 	github.com/invopop/xmldsig v0.14.0 // indirect
 	github.com/jonboulle/clockwork v0.5.0 // indirect
 	github.com/labstack/echo/v4 v4.15.3 // indirect

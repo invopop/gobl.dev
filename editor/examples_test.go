@@ -106,6 +106,7 @@ func TestExampleSamples(t *testing.T) {
 		"es-facturae": "es-facturae-v3",
 		"fr-ctc":      "cii+fr-ctc-cius-v1",
 		"hr-eracun":   "ubl+hr-eracun-v1",
+		"mx-cfdi":     "mx-cfdi-v4",
 		"ro-efactura": "ubl+cius-ro-v1",
 		"sa-zatca":    "ubl+sa-zatca-v1",
 	}

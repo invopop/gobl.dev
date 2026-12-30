@@ -10,6 +10,7 @@
 	"supplier": {
 		"name": "Tvrtka A d.o.o.",
 		"tax_id": { "country": "HR", "code": "12345678903" },
+		"ext": { "hr-eracun-vat-status": "registered" },
 		"people": [
 			{
 				"key": "operator",
